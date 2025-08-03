@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Servicios Registrados</title>
+</head>
+<body>
+<h2>Lista de Servicios</h2>
+<table border="1">
+    <tr>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th>Descripción</th>
+    </tr>
+    <tr th:each="s : ${servicios}">
+        <td th:text="${s.nombre}"></td>
+        <td th:text="${s.precio}"></td>
+        <td th:text="${s.descripcion}"></td>
+    </tr>
+</table>
+<br>
+<a href="/">Volver al inicio</a>
+</body>
+</html>
